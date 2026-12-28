@@ -8,7 +8,7 @@ View the live preview here: [Crescendo – Audio Gear Landing Page](https://code
 
 ## Website Preview
 
-![Crescendo Audio Gear Landing Page](images/web-preview.png)
+![Crescendo Audio Gear Landing Page](images/webpreview.png)
 
 ## Philosophy & Craft Vision
 
