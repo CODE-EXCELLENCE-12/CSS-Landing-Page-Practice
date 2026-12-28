@@ -4,7 +4,7 @@ A CSS-based audio gear landing page created as part of my frontend development l
 
 ## Live Demo
 
-View the live preview here: [Crescendo – Audio Gear Landing Page](ADD-YOUR-GITHUB-PAGES-LINK)
+View the live preview here: [Crescendo – Audio Gear Landing Page](https://code-excellence-12.github.io/CSS-Landing-Page-Practice/)
 
 ## Website Preview
 
